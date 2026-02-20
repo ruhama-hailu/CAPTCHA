@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>CAPTCHA</title>
+    <link  rel="stylesheet" href="CAPTCHA.css">
+    
+    <script>
+        let score=0;
+        function areyouarobot(){
+        let sleepHrs= prompt("How Many hours do you sleep per day");
+        if (sleepHrs=="4"|| sleepHrs=="3"){
+            score=score+1;
+        }
+        let likeMusic= prompt("Do you enjoy music? (yes/no)");
+        if (likeMusic==="yes"){
+            score=score+1;
+        }
+        let getsTired = prompt(" Do you ever get tired? (yes/no)");
+        if (getsTired=="yes"){
+            score=score+1;
+        }
+        let mathquestion= prompt ("what do you get when you multipy 11 by 12?");
+        if (mathquestion=="132"){
+            score=score+1;
+        }
+        if (score>=3){
+            document.getElementById("finalrespnse").innerText= "You are definitely human!";
+        }
+        else if(score==0){
+            document.getElementById("finalrespnse").innerText= "Robot Detected!";
+        }
+        else{
+            document.getElementById("finalrespnse").innerText= 
+            
+            "Half Human, Half Robot!";
+        }
+
+        }
+    </script>
+
+    </head>
+    <body>
+        <h1>
+            Welcome to Our "Are You Human?" Page!
+        </h1>
+        <div>
+        <p> This page is basically an "are you a robot page" like the ones we often find different websites.
+            The purpose of making this is mainly to implement the basics of what we have learnt so far
+            on html, css and javascript. So what it basically does is, it asks the user four questions and
+            based on their answer it will try to identify them as:
+        </p>
+        <ul> 
+            <li> Human</li>
+            <li> Half Robot</li>
+            <li> Robot</li>
+        </ul>
+        </div>
+        <br> <br>
+        <button onclick="areyouarobot()">Start Test</button>
+         <p id="finalrespnse"></p>
+        
+        
+        
+   
+
+    </body>
+
+</html>

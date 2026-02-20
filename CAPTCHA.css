@@ -1,0 +1,29 @@
+body {
+    background-color: rgb(255, 255, 254);
+}
+button{
+    width: fit-content;
+    height: 40px;
+    font-weight: bold;
+    font-size: large;
+    background-color: 
+    rgb(215, 223, 197);
+    transition: color 3s;
+
+}
+button:hover{
+     background-color:rgb(165, 179, 165);
+   
+}
+
+h1{
+    display: flex;
+    justify-content: center;
+}
+#finalrespnse{
+    font-size: xx-large;
+    font-weight: bolder;
+}
+div{
+    font-size: larger;
+}
